@@ -1,0 +1,6 @@
+{
+  "name": "Video Voice Translator",
+  "description": "Upload a video to transcribe and translate its spoken audio into another language with AI-generated voiceovers.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
